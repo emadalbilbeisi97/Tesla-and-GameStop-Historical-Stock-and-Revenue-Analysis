@@ -10,8 +10,9 @@ Portfolio presentation of a guided data-analysis exercise comparing historical T
 
 - Downloads historical share-price data with `yfinance`.
 - Retrieves quarterly revenue tables from the educational data pages linked below.
-- Cleans the revenue values and plots both measures in separate static panels.
-- Shows share prices through June 14, 2021, and revenue through April 30, 2021.
+- Cleans the revenue values and plots both measures in separate static panels. 
+
+- Shows share prices through June 14, 2021, and revenue through April 30, 2021..
 
 The figures are static comparisons, not an interactive dashboard. Price and revenue have different units and reporting frequencies; the charts do not imply that one causes the other.
 
