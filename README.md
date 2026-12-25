@@ -27,15 +27,25 @@ The revenue pages are static educational snapshots, not live financial filings. 
 
 1. Use Python 3.10 or later.
 2. Create and activate a virtual environment.
-3. Install dependencies:
 
    ```powershell
+   py -3.10 -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   python -m pip install --upgrade pip
    python -m pip install -r requirements.txt
    ```
 
-4. Open `stock_revenue_analysis.ipynb` in VS Code or Jupyter and run all cells. An internet connection is required to retrieve the data.
+   macOS/Linux users can activate the environment with
+   `source .venv/bin/activate`.
 
-The notebook also includes a `%pip` cell for installing its dependencies into the active Jupyter kernel. `requirements.txt` supports standard environment setup outside the notebook.
+3. Open `stock_revenue_analysis.ipynb` in VS Code or Jupyter and select the
+   `.venv` Python kernel.
+4. Run **Restart Kernel and Run All Cells**. An internet connection is
+   required to retrieve the market and revenue data.
+
+The notebook also includes a `%pip` cell for installing packages into the
+active Jupyter kernel. `requirements.txt` is recommended for reproducible
+environment setup outside the notebook.
 
 ## Project structure
 
