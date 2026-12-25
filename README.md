@@ -10,9 +10,8 @@ Portfolio presentation of a guided data-analysis exercise comparing historical T
 
 - Downloads historical share-price data with `yfinance`.
 - Retrieves quarterly revenue tables from the educational data pages linked below.
-- Cleans the revenue values and plots both measures in separate static panels. 
-
-- Shows share prices through June 14, 2021, and revenue through April 30, 2021..
+- Cleans the revenue values and plots both measures in separate static panels.
+- Shows share prices through June 14, 2021, and revenue through April 30, 2021.
 
 The figures are static comparisons, not an interactive dashboard. Price and revenue have different units and reporting frequencies; the charts do not imply that one causes the other.
 
@@ -48,13 +47,30 @@ The notebook also includes a `%pip` cell for installing packages into the
 active Jupyter kernel. `requirements.txt` is recommended for reproducible
 environment setup outside the notebook.
 
+## Results and Visualizations
+
+### Tesla: Historical Share Price and Quarterly Revenue
+
+![Tesla historical share price and quarterly revenue](./images/tesla_stock_revenue.png)
+
+This visualization compares Tesla's historical closing share price with its quarterly revenue over the periods available in the project data. The chart shows both measures separately because they use different units and reporting frequencies.
+
+### GameStop: Historical Share Price and Quarterly Revenue
+
+![GameStop historical share price and quarterly revenue](./images/gamestop_stock_revenue.png)
+
+This visualization compares GameStop's historical closing share price with its quarterly revenue over the periods available in the project data. It provides a static historical comparison and does not establish a relationship or causal effect between the two measures.
+
 ## Project structure
 
 ```text
 portfolio/
 ├── README.md
 ├── requirements.txt
-└── stock_revenue_analysis.ipynb
+├── stock_revenue_analysis.ipynb
+└── images/
+    ├── gamestop_stock_revenue.png
+    └── tesla_stock_revenue.png
 ```
 
 ## Attribution
